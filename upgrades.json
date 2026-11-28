@@ -1,0 +1,91 @@
+[
+  {
+    "id": "gloves",
+    "name": "Gants de récolte",
+    "detail": "+1 poussière par clic",
+    "icon": "🧤",
+    "baseCost": 25,
+    "click": 1,
+    "rate": 0
+  },
+  {
+    "id": "garden",
+    "name": "Jardin lunaire",
+    "detail": "+1 poussière par seconde",
+    "icon": "🌱",
+    "baseCost": 50,
+    "click": 0,
+    "rate": 1,
+    "unlockAfterPrevious": 10
+  },
+  {
+    "id": "drone",
+    "name": "Drone astral",
+    "detail": "+5 poussières par seconde",
+    "icon": "🛰️",
+    "baseCost": 180,
+    "click": 0,
+    "rate": 5,
+    "unlockAfterPrevious": 10
+  },
+  {
+    "id": "observatory",
+    "name": "Observatoire",
+    "detail": "+25 poussières par seconde",
+    "icon": "🔭",
+    "baseCost": 650,
+    "click": 0,
+    "rate": 25,
+    "unlockAfterPrevious": 10
+  },
+  {
+    "id": "planet",
+    "name": "Planète",
+    "detail": "+100 poussières par seconde",
+    "icon": "🪐",
+    "baseCost": 10000,
+    "click": 0,
+    "rate": 100,
+    "unlockAfterPrevious": 1
+  },
+  {
+    "id": "planet1",
+    "name": "Planète",
+    "detail": "+100 poussières par seconde",
+    "icon": "🪐",
+    "baseCost": 10000,
+    "click": 0,
+    "rate": 100,
+    "unlockAfterPrevious": 1
+  },
+  {
+    "id": "planet2",
+    "name": "Planète",
+    "detail": "+100 poussières par seconde",
+    "icon": "🪐",
+    "baseCost": 10000,
+    "click": 0,
+    "rate": 100,
+    "unlockAfterPrevious": 1
+  },
+  {
+    "id": "planet3",
+    "name": "Planète",
+    "detail": "+100 poussières par seconde",
+    "icon": "🪐",
+    "baseCost": 10000,
+    "click": 0,
+    "rate": 100,
+    "unlockAfterPrevious": 1
+  },
+  {
+    "id": "planet4",
+    "name": "Planète",
+    "detail": "+100 poussières par seconde",
+    "icon": "🪐",
+    "baseCost": 10000,
+    "click": 0,
+    "rate": 100,
+    "unlockAfterPrevious": 1
+  }
+]

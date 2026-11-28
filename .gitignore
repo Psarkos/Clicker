@@ -1,0 +1,5 @@
+__pycache__/
+*.py[cod]
+clicker.sqlite3
+clicker.sqlite3-shm
+clicker.sqlite3-wal
