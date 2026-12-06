@@ -1,0 +1,62 @@
+<!doctype html>
+<html lang="fr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#111026">
+  <title>Connexion · AstreVive Énergies</title>
+  <link rel="stylesheet" href="/client/css/styles.css">
+</head>
+<body>
+  <div class="shell">
+    <header class="topbar">
+      <a class="brand brand-link" href="/" aria-label="AstreVive Énergies — accueil">
+        <span class="brand-mark" aria-hidden="true">
+          <img class="brand-mark-image" src="/client/assets/brand-mark.svg" alt="">
+        </span>
+        <span>
+          <span class="brand-name">AstreVive Énergies</span>
+          <span class="brand-caption">Réanimons les étoiles, alimentons la galaxie</span>
+        </span>
+      </a>
+    </header>
+
+    <main class="auth-layout">
+      <section class="auth-hero" aria-labelledby="auth-title">
+        <div class="eyebrow">La prochaine étoile attend son équipe</div>
+        <h1 id="auth-title">Reprends la mission.</h1>
+        <p>Connecte-toi ou crée un compte pour relancer des étoiles mortes, livrer leur énergie et développer l’entreprise.</p>
+        <div class="auth-orbit" aria-hidden="true">
+          <img class="auth-star-image" src="/client/assets/star-stage-0.svg" alt="">
+        </div>
+      </section>
+
+      <section class="account-panel" aria-label="Connexion ou création de compte">
+        <div class="account-forms">
+          <form class="account-form" id="login-form">
+            <h2>Connexion</h2>
+            <label for="login-username">Nom de joueur</label>
+            <input id="login-username" name="username" minlength="3" maxlength="32" pattern="[A-Za-z0-9_\x2D]+" autocomplete="username" required>
+            <label for="login-password">Mot de passe</label>
+            <input id="login-password" name="password" type="password" minlength="10" maxlength="128" autocomplete="current-password" required>
+            <button class="account-submit" type="submit">Se connecter</button>
+          </form>
+
+          <form class="account-form" id="register-form">
+            <h2>Créer un compte</h2>
+            <label for="register-username">Nom de joueur</label>
+            <input id="register-username" name="username" minlength="3" maxlength="32" pattern="[A-Za-z0-9_\x2D]+" autocomplete="username" required>
+            <label for="register-password">Mot de passe (10 caractères min.)</label>
+            <input id="register-password" name="password" type="password" minlength="10" maxlength="128" autocomplete="new-password" required>
+            <button class="account-submit" type="submit">Créer mon compte</button>
+          </form>
+        </div>
+        <p class="account-help">Le nom de joueur utilise des lettres, chiffres, tirets ou soulignés. Choisis un mot de passe unique.</p>
+        <p class="auth-status" id="auth-status" role="status" aria-live="polite"></p>
+      </section>
+    </main>
+  </div>
+
+  <script type="module" src="/client/js/auth.js"></script>
+</body>
+</html>

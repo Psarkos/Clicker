@@ -1,0 +1,81 @@
+[
+  {
+    "id": "field_crew",
+    "name": "Équipe d'amorçage",
+    "detail": "+1 unité d’énergie par intervention manuelle",
+    "image": "/client/assets/installations/field-crew.svg",
+    "baseCreditCost": 25,
+    "energyPerIntervention": 1,
+    "energyPerSecond": 0
+  },
+  {
+    "id": "plasma_injectors",
+    "name": "Injecteurs de plasma",
+    "detail": "+1 unité d’énergie fournie par seconde",
+    "image": "/client/assets/installations/plasma-injectors.svg",
+    "baseCreditCost": 50,
+    "energyPerIntervention": 0,
+    "energyPerSecond": 1,
+    "unlockAfterPrevious": 10
+  },
+  {
+    "id": "revival_drones",
+    "name": "Drones de revitalisation",
+    "detail": "+5 unités d’énergie fournies par seconde",
+    "image": "/client/assets/installations/revival-drones.svg",
+    "baseCreditCost": 180,
+    "energyPerIntervention": 0,
+    "energyPerSecond": 5,
+    "unlockAfterPrevious": 10
+  },
+  {
+    "id": "stellar_collectors",
+    "name": "Collecteurs stellaires",
+    "detail": "+25 unités d’énergie fournies par seconde",
+    "image": "/client/assets/installations/stellar-collectors.svg",
+    "baseCreditCost": 650,
+    "energyPerIntervention": 0,
+    "energyPerSecond": 25,
+    "unlockAfterPrevious": 10
+  },
+  {
+    "id": "support_colonies",
+    "name": "Colonies de soutien",
+    "detail": "+100 unités d’énergie fournies par seconde",
+    "image": "/client/assets/installations/support-colonies.svg",
+    "baseCreditCost": 10000,
+    "energyPerIntervention": 0,
+    "energyPerSecond": 100,
+    "unlockAfterPrevious": 1
+  },
+  {
+    "id": "dyson_sphere",
+    "name": "Sphère de Dyson",
+    "detail": "+1 500 unités d’énergie fournies par seconde",
+    "image": "/client/assets/installations/dyson-sphere.svg",
+    "baseCreditCost": 500000,
+    "energyPerIntervention": 0,
+    "energyPerSecond": 1500,
+    "unlockAfterPrevious": 10
+  },
+  {
+    "id": "pulsar_network",
+    "name": "Réseau de pulsars",
+    "detail": "+20 000 unités d’énergie fournies par seconde",
+    "image": "/client/assets/installations/pulsar-network.svg",
+    "baseCreditCost": 25000000,
+    "energyPerIntervention": 0,
+    "energyPerSecond": 20000,
+    "unlockAfterPrevious": 10
+  },
+  {
+    "id": "black_hole_extractor",
+    "name": "Extracteur de trou noir",
+    "detail": "+300 000 unités d’énergie fournies par seconde",
+    "image": "/client/assets/installations/black-hole-extractor.svg",
+    "baseCreditCost": 1000000000,
+    "energyPerIntervention": 0,
+    "energyPerSecond": 300000,
+    "unlockAfterPrevious": 10
+  }
+]

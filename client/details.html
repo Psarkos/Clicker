@@ -1,0 +1,87 @@
+<!doctype html>
+<html lang="fr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#111026">
+  <title>Rapport de mission · AstreVive Énergies</title>
+  <link rel="stylesheet" href="/client/css/styles.css">
+</head>
+<body>
+  <div class="shell">
+    <header class="topbar">
+      <a class="brand brand-link" href="/" aria-label="Retour au centre de contrôle">
+        <span class="brand-mark" aria-hidden="true">
+          <img class="brand-mark-image" src="/client/assets/brand-mark.svg" alt="">
+        </span>
+        <span>
+          <span class="brand-name">AstreVive Énergies</span>
+          <span class="brand-caption">Rapport de mission</span>
+        </span>
+      </a>
+      <nav class="details-nav" aria-label="Navigation">
+        <span class="account-name" id="details-player"></span>
+        <a class="account-button account-link" href="/">Retour au centre de contrôle</a>
+      </nav>
+    </header>
+
+    <main class="details-content">
+      <section class="details-heading" aria-labelledby="details-title">
+        <div>
+          <div class="eyebrow">Dossier de revitalisation</div>
+          <h1 id="details-title">Installations &amp; technologies</h1>
+          <p>Débit énergétique, rémunération du contrat et technologies récupérées.</p>
+        </div>
+        <button class="account-button" id="refresh-details" type="button">Actualiser</button>
+      </section>
+
+      <section class="details-summary" aria-label="Résumé de la partie">
+        <article class="detail-summary-card">
+          <span class="detail-summary-label">Crédits de l’entreprise</span>
+          <strong id="details-credits">—</strong>
+        </article>
+        <article class="detail-summary-card">
+          <span class="detail-summary-label">Énergie fournie</span>
+          <strong id="details-energy-per-second">—</strong>
+        </article>
+        <article class="detail-summary-card">
+          <span class="detail-summary-label">Énergie par intervention</span>
+          <strong id="details-energy-per-intervention">—</strong>
+        </article>
+        <article class="detail-summary-card">
+          <span class="detail-summary-label">Installations déployées</span>
+          <strong id="details-deployed-installations">—</strong>
+        </article>
+        <article class="detail-summary-card">
+          <span class="detail-summary-label">Technologies récupérées</span>
+          <strong id="details-owned-technologies">—</strong>
+        </article>
+      </section>
+
+      <p class="details-status" id="details-status" role="status" aria-live="polite">Chargement des données…</p>
+
+      <div class="details-columns">
+        <section class="details-panel" aria-labelledby="installations-title">
+          <div class="details-section-heading">
+            <h2 id="installations-title">Installations</h2>
+            <span class="details-count" id="installation-count">0 / 0 déployées</span>
+          </div>
+          <p class="details-section-description">Énergie livrée par seconde et par intervention grâce à chaque installation.</p>
+          <div class="detail-list" id="installation-details"></div>
+        </section>
+
+        <section class="details-panel" aria-labelledby="technologies-title">
+          <div class="details-section-heading">
+            <h2 id="technologies-title">Technologies</h2>
+            <span class="details-count" id="technology-count">0 / 0 récupérées</span>
+          </div>
+          <p class="details-section-description">Les modules récupérés augmentent le rendement énergétique des installations.</p>
+          <div class="detail-list" id="technology-details"></div>
+        </section>
+      </div>
+    </main>
+  </div>
+
+  <script type="module" src="/client/js/details.js"></script>
+</body>
+</html>

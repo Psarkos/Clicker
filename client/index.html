@@ -1,0 +1,105 @@
+<!doctype html>
+<html lang="fr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#111026">
+  <title>AstreVive Énergies · Revitalisation stellaire</title>
+  <link rel="stylesheet" href="/client/css/styles.css">
+</head>
+<body class="game-page">
+  <div class="shell">
+    <header class="topbar">
+      <div class="brand">
+        <div class="brand-mark" aria-hidden="true">
+          <img class="brand-mark-image" src="/client/assets/brand-mark.svg" alt="">
+        </div>
+        <div>
+          <div class="brand-name">AstreVive Énergies</div>
+          <div class="brand-caption">Réanimons les étoiles, alimentons la galaxie</div>
+        </div>
+      </div>
+      <div class="account-bar" id="account-bar" hidden>
+        <div class="save-status" aria-live="polite"><span class="save-dot"></span><span id="save-status">Synchronisé</span></div>
+        <span class="account-name" id="account-name"></span>
+        <a class="account-button account-link" href="/details">Rapport</a>
+        <button class="account-button" id="logout" type="button">Déconnexion</button>
+      </div>
+    </header>
+
+    <main id="game-content" class="game-content" hidden>
+      <div class="dashboard-overview">
+        <section class="intro">
+          <div class="eyebrow">Mission de revitalisation · Contrat 01</div>
+          <h1>Redonne vie à une étoile morte.</h1>
+          <p>Réanime son cœur, livre son énergie et touche un crédit pour chaque unité fournie.</p>
+        </section>
+
+        <section class="stats" aria-label="Statistiques">
+          <div class="stat">
+            <div class="stat-label">Crédits de l’entreprise</div>
+            <div class="stat-value"><span id="credits">0</span><span class="stat-unit">Cr</span></div>
+          </div>
+          <div class="stat">
+            <div class="stat-label">Énergie fournie</div>
+            <div class="stat-value"><span id="energy-per-second">0</span><span class="stat-unit">U / sec</span></div>
+          </div>
+          <div class="stat">
+            <div class="stat-label">Énergie livrée au total</div>
+            <div class="stat-value"><span id="energy-supplied">0</span><span class="stat-unit">U</span></div>
+          </div>
+        </section>
+      </div>
+
+      <div class="game-grid">
+        <section class="panel garden" id="asteroid-field" aria-label="Zone de revitalisation stellaire">
+          <div class="garden-label">Cœur stellaire inactif · amorce la revitalisation</div>
+          <div class="star-wrap" id="star-wrap">
+            <div class="orbit orbit-two" aria-hidden="true"></div>
+            <div class="orbit" aria-hidden="true"></div>
+            <button class="star-button" id="click-star" type="button" aria-label="Fournir de l’énergie à l’étoile">
+              <img
+                class="star-core"
+                id="star-image"
+                src="/client/assets/star-stage-0.svg"
+                alt=""
+                aria-hidden="true"
+              >
+            </button>
+          </div>
+          <div class="click-hint">Intervention manuelle · <strong>+<span id="energy-per-intervention">1</span> U par clic</strong></div>
+          <div class="garden-foot" id="garden-foot" aria-live="polite">Contrat actif : 1 crédit par unité d’énergie livrée.</div>
+        </section>
+
+        <section class="panel shop" aria-labelledby="shop-title">
+          <div class="shop-heading">
+            <h2 id="shop-title">Infrastructures énergétiques</h2>
+            <span class="shop-count" id="installation-count">0 installations</span>
+          </div>
+          <p class="shop-description">Réinvestis tes crédits dans des systèmes de relance et de captage.</p>
+          <div class="installation-list" id="installation-list"></div>
+          <section class="technologies-section" aria-labelledby="technologies-title">
+            <div class="technologies-heading">
+              <h3 id="technologies-title">Technologies récupérées</h3>
+              <span class="technology-count" id="technology-count">0 / 0 récupérées</span>
+            </div>
+            <div class="technologies-list" id="technologies-list"></div>
+          </section>
+          <div class="progress-card">
+            <div class="progress-top"><span>Prochain contrat</span><strong id="next-goal">100 Cr</strong></div>
+            <div class="progress-top progress-name"><span id="goal-name">Contrat local</span><span id="goal-progress">0%</span></div>
+            <div class="progress-track"><div class="progress-fill" id="progress-fill"></div></div>
+          </div>
+        </section>
+      </div>
+      <footer class="footer">
+        <span>Contrats, crédits et installations sauvegardés sur ton compte.</span>
+        <button class="reset-button" id="reset-game" type="button">Lancer une nouvelle mission</button>
+      </footer>
+    </main>
+  </div>
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+  <script type="module" src="/client/js/app.js"></script>
+</body>
+</html>

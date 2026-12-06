@@ -1,0 +1,95 @@
+{
+  "asteroid": {
+    "spawnIntervalSeconds": {
+      "min": 30,
+      "max": 60
+    },
+    "flightDurationSeconds": 6
+  },
+  "technologies": [
+    {
+      "id": "focusing_lens",
+      "revealInstallationId": "stellar_collectors",
+      "name": "Lentille de focalisation",
+      "description": "Chaque Collecteur stellaire fournit 25 % d’énergie supplémentaire.",
+      "image": "/client/assets/technologies/focusing-lens.svg",
+      "effect": {
+        "type": "energy_bonus_per_installation",
+        "installationId": "stellar_collectors",
+        "fraction": 0.25
+      }
+    },
+    {
+      "id": "conversion_gloves",
+      "revealInstallationId": "plasma_injectors",
+      "name": "Gants de conversion",
+      "description": "Chaque installation autre que l’Équipe d’amorçage ajoute +1 unité d’énergie par intervention.",
+      "image": "/client/assets/technologies/conversion-gloves.svg",
+      "effect": {
+        "type": "intervention_energy_bonus_per_installation",
+        "excludeInstallationId": "field_crew",
+        "amount": 1
+      }
+    },
+    {
+      "id": "lunar_trajectory_chart",
+      "revealInstallationId": "plasma_injectors",
+      "name": "Carte de trajectoire lunaire",
+      "description": "Chaque Injecteur de plasma fournit 25 % d’énergie supplémentaire.",
+      "image": "/client/assets/technologies/lunar-trajectory-chart.svg",
+      "effect": {
+        "type": "energy_bonus_per_installation",
+        "installationId": "plasma_injectors",
+        "fraction": 0.25
+      }
+    },
+    {
+      "id": "drone_reactor",
+      "revealInstallationId": "revival_drones",
+      "name": "Réacteur de drone",
+      "description": "Chaque Drone de revitalisation fournit 25 % d’énergie supplémentaire.",
+      "image": "/client/assets/technologies/drone-reactor.svg",
+      "effect": {
+        "type": "energy_bonus_per_installation",
+        "installationId": "revival_drones",
+        "fraction": 0.25
+      }
+    },
+    {
+      "id": "colony_core",
+      "revealInstallationId": "support_colonies",
+      "name": "Noyau de colonie",
+      "description": "Chaque Colonie de soutien fournit 25 % d’énergie supplémentaire.",
+      "image": "/client/assets/technologies/colony-core.svg",
+      "effect": {
+        "type": "energy_bonus_per_installation",
+        "installationId": "support_colonies",
+        "fraction": 0.25
+      }
+    },
+    {
+      "id": "pulsar_relay",
+      "revealInstallationId": "plasma_injectors",
+      "name": "Relais pulsar",
+      "description": "Chaque installation autre que l’Équipe d’amorçage ajoute +2 unités d’énergie par intervention.",
+      "image": "/client/assets/technologies/pulsar-relay.svg",
+      "effect": {
+        "type": "intervention_energy_bonus_per_installation",
+        "excludeInstallationId": "field_crew",
+        "amount": 2
+      }
+    },
+    {
+      "id": "dark_matter_converter",
+      "revealInstallationId": "black_hole_extractor",
+      "name": "Convertisseur de matière noire",
+      "description": "Chaque Extracteur de trou noir fournit 25 % d’énergie supplémentaire.",
+      "image": "/client/assets/technologies/dark-matter-converter.svg",
+      "effect": {
+        "type": "energy_bonus_per_installation",
+        "installationId": "black_hole_extractor",
+        "fraction": 0.25
+      }
+    }
+  ]
+}
