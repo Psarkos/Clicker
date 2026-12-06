@@ -106,4 +106,4 @@ python3 -m unittest -v
 Les tests utilisent une base temporaire et ne modifient pas `clicker.sqlite3`.
 
 ## Temps de travail
-1 heure
+Ce projet a demandé 3h30 de travail au total.
